@@ -1,0 +1,9 @@
+node_modules/
+web/node_modules/
+web/dist/
+web/.qa/
+web/_astra_prompt.txt
+deploy_onyx.ps1
+*.secret.txt
+.env
+.DS_Store
