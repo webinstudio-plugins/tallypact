@@ -3,9 +3,24 @@
 **TallyPact** is a self-contained Gno.land (`v1.8.1`, `onyx-1` testnet) smart contract realm and zero-backend interactive web console for programmable multi-milestone `ugnot` escrow, SHA-256 deliverable proofs, M-of-N arbiter dispute adjudication, and native Gno `v1.8.1` Session-Key spending guardrails.
 
 > **Built for Gnome Tavern Hackathon | Gno.land**  
-> **Target Onyx Testnet Realm Path:** `gno.land/r/g1cslle2flqyvf0vk30l4jqlrz8zzn3xf3f5kwc9/tallypact`  
-> **Live Web Console:** `https://webinstudio-plugins.github.io/tallypact/`  
+> **Live Onyx-1 Testnet Deployment (`gnoweb`):** https://onyx.testnets.gno.land/r/g1cslle2flqyvf0vk30l4jqlrz8zzn3xf3f5kwc9/tallypact  
+> **Live Realm Path:** `gno.land/r/g1cslle2flqyvf0vk30l4jqlrz8zzn3xf3f5kwc9/tallypact`  
+> **Escrow Vault Address (`DerivePkgBech32Addr`):** `g1wtnvpsudxeytxpp69ah567xeathvvyjqp6kcus`  
+> **Live Web Console (Onyx-1 Live RPC + Sandbox):** https://webinstudio-plugins.github.io/tallypact/  
 > **License:** MIT
+
+---
+
+## Live Onyx-1 Testnet Verification Proofs
+
+| Action | Block Height | Verified `onyx-1` Transaction Hash |
+| --- | --- | --- |
+| Deploy Realm (`addpkg`) | `1616735` | `2CwoFPmIUvh7b+EwPECxLgDOafkzRNipFKbdEycrS7M=` |
+| `CreatePact` #1 (`3 GNOT`, 2 milestones, 2/3 quorum, `1 GNOT` session cap) | `1616773` | `IXGnHbNAvVPr4QRh8tBbTw6c+qEBGKR2922xB5g/t4w=` |
+| `CreatePact` #2 (`5 GNOT`, 3 milestones, 2/3 quorum, `1.5 GNOT` session cap) | `1616774` | `aITFoi9pzg9ogaUwcpnbhWRiI2oECvbzlsVijBYHteQ=` |
+| `SubmitDeliverable` Pact #1 · M0 (SHA-256 proof) | `1616775` | `ZDrgIVgs4NAVsNKvFoCuXiIr17cxInYQVHu6d6YjhII=` |
+| `SubmitDeliverable` Pact #1 · M1 (SHA-256 proof) | `1616776` | `P09ZmbZ9xEwIKPvM9yQqehaC/0NkizcGJWeQP4h3DKA=` |
+| `ApproveMilestone` Pact #1 · M0 (`1 GNOT` atomic vault payout) | `1616777` | `Mj52NchW5wsLBjKnEvyhyFQRWGxK4WB9HpSTf8wP7e8=` |
 
 ---
 
